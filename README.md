@@ -1,3 +1,5 @@
+[EDIT] See https://github.com/phpstan/phpstan-src/pull/4522 - update successfull! Issue solved.
+
 Minimal repo for https://github.com/phpstan/phpstan/discussions/13755
 
 Steps:
